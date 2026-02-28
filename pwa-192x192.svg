@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192">
+  <rect width="192" height="192" fill="#f7df1e" rx="38"/>
+  <!-- Металлический коннектор USB -->
+  <rect x="66" y="41" width="60" height="45" fill="#ffffff" rx="6"/>
+  <!-- Отверстия на коннекторе -->
+  <rect x="77" y="52" width="12" height="12" fill="#f7df1e" rx="3"/>
+  <rect x="103" y="52" width="12" height="12" fill="#f7df1e" rx="3"/>
+  <!-- Корпус флешки/устройства -->
+  <rect x="51" y="79" width="90" height="71" fill="#2b2b2b" rx="12"/>
+  <!-- Инициалы m3 -->
+  <text x="96" y="120" fill="#f7df1e" font-family="system-ui, sans-serif" font-weight="800" font-size="30" text-anchor="middle" dominant-baseline="central">m3</text>
+</svg>
